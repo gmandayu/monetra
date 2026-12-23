@@ -9,7 +9,21 @@
         "build": "turbo build",
         "lint": "turbo lint",
         "typecheck": "turbo typecheck",
-        "test": "echo \"Error: no test specified\" && exit 1"
+        "format": "prettier --write .",
+        "format:check": "prettier --check .",
+        "format:root": "prettier --write '*.{json,js,ts,md,yml,yaml}'",
+        "format:apps": "prettier --write 'apps/**/*'",
+        "format:check:apps": "prettier --check 'apps/**/*'",
+        "format:docs": "prettier --write 'apps/docs/*'",
+        "format:check:docs": "prettier --check 'apps/docs/*'",
+        "clean": "turbo clean",
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "prepare": "husky"
+    },
+    "lint-staged": {
+        "*.{js,jsx,ts,tsx,mjs,cjs,mts,cts,json,jsonc,css,scss,md,mdx,yml,yaml,html,vue,svelte}": [
+            "prettier --write"
+        ]
     },
     "keywords": [],
     "author": "",
@@ -24,7 +38,16 @@
     "packageManager": "pnpm@12.30.1",
     "type": "module",
     "devDependencies": {
+        "@commitlint/cli": "^21.3.0",
+        "@commitlint/config-conventional": "^21.3.0",
+        "husky": "^9.1.7",
+        "knip": "^6.57.0",
+        "lint-staged": "^17.7.1",
         "only-allow": "^1.2.2",
-        "turbo": "^2.11.17"
+        "oxlint": "^1.99.0",
+        "prettier": "^3.10.3",
+        "syncpack": "^15.6.0",
+        "turbo": "^2.11.17",
+        "typescript": "^7.1.2"
     }
 }

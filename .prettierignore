@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# Expo
+.expo/
+web-build/
+
+# Turborepo
+.turbo/
+
+# Coverage
+coverage/
+
+# Generated files
+*.generated.*
+
+# Lockfiles
+pnpm-lock.yaml
+
+# Environment
+.env
+.env.*
+
+# Logs
+*.log
+
+# Git
+.git/
+
+*.tsbuildinfo
