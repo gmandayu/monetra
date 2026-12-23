@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 820" role="img" aria-labelledby="title">
+  <title id="title">Monetra — Every transaction matters.</title>
+  <g fill="#ffffff">
+    <rect x="190" y="35" width="320" height="320" rx="68" fill="none" stroke="#ffffff" stroke-width="20"/>
+    <path d="M260 285V105h40l50 66 50-66h40v180h-40V168l-50 67-50-67v117z"/>
+    <text x="350" y="505" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="112" font-weight="750" letter-spacing="-4">Monetra</text>
+    <text x="350" y="570" text-anchor="middle" font-family="Inter, Arial, Helvetica, sans-serif" font-size="30" fill="#bdbdbd">Every transaction matters.</text>
+  </g>
+</svg>
