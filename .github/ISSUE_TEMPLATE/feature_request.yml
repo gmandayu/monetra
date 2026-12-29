@@ -1,0 +1,77 @@
+name: Feature request
+description: Propose a user-facing improvement for Monetra.
+title: '[Feature]: '
+labels:
+    - '✨ feature'
+body:
+    - type: markdown
+      attributes:
+          value: |
+              Thank you for suggesting an improvement to Monetra.
+              Focus on the user problem and desired outcome.
+              Do not include secrets, personal information, or real financial data.
+
+    - type: textarea
+      id: problem
+      attributes:
+          label: User problem
+          description: What problem or difficulty does the user experience?
+          placeholder: Describe the problem from the user's perspective...
+      validations:
+          required: true
+
+    - type: textarea
+      id: outcome
+      attributes:
+          label: Desired outcome
+          description: What should users be able to achieve after this improvement?
+          placeholder: Describe the desired user experience...
+      validations:
+          required: true
+
+    - type: textarea
+      id: solution
+      attributes:
+          label: Proposed solution
+          description: Describe a possible feature or approach to address the problem.
+          placeholder: Explain your proposed solution...
+      validations:
+          required: false
+
+    - type: textarea
+      id: alternatives
+      attributes:
+          label: Alternatives
+          description: Have you considered other approaches or workarounds?
+          placeholder: Describe alternative solutions...
+      validations:
+          required: false
+
+    - type: textarea
+      id: constraints
+      attributes:
+          label: Product, privacy, or financial constraints
+          description: Mention relevant product rules, privacy concerns, or financial integrity requirements.
+          placeholder: |
+              - Product constraints:
+              - Privacy considerations:
+              - Financial integrity considerations:
+      validations:
+          required: false
+
+    - type: textarea
+      id: context
+      attributes:
+          label: Additional context
+          description: Provide examples, references, screenshots, or other useful information.
+          placeholder: Add any relevant context...
+      validations:
+          required: false
+
+    - type: checkboxes
+      id: sensitive_information
+      attributes:
+          label: Sensitive information
+          options:
+              - label: I confirm that this request does not contain secrets, personal information, or real financial data.
+                required: true

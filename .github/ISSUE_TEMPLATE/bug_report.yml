@@ -1,0 +1,72 @@
+name: Bug report
+description: Report a reproducible problem in Monetra.
+title: '[Bug]: '
+labels:
+    - '🐛 bug'
+body:
+    - type: markdown
+      attributes:
+          value: |
+              Do not include secrets, personal information, or real financial data.
+              Please provide enough information to reproduce and investigate the issue.
+
+    - type: textarea
+      id: summary
+      attributes:
+          label: Bug description
+          description: Clearly describe the problem.
+          placeholder: Describe what happened...
+      validations:
+          required: true
+
+    - type: textarea
+      id: steps
+      attributes:
+          label: Steps to reproduce
+          description: Provide clear steps to reproduce the issue.
+          placeholder: |
+              1. Open...
+              2. Navigate to...
+              3. Perform...
+              4. Observe the issue.
+      validations:
+          required: true
+
+    - type: textarea
+      id: expected
+      attributes:
+          label: Expected behavior
+          description: Describe what should happen.
+      validations:
+          required: true
+
+    - type: textarea
+      id: actual
+      attributes:
+          label: Actual behavior
+          description: Describe what actually happened.
+      validations:
+          required: true
+
+    - type: textarea
+      id: environment
+      attributes:
+          label: Environment
+          description: Provide relevant environment information.
+          placeholder: |
+              - Workspace (web/mobile/domain):
+              - OS:
+              - Browser / Device:
+              - Application version:
+              - Other relevant versions:
+          render: text
+      validations:
+          required: true
+
+    - type: checkboxes
+      id: sensitive_information
+      attributes:
+          label: Sensitive information
+          options:
+              - label: I confirm that this report does not contain secrets, personal information, or real financial data.
+                required: true

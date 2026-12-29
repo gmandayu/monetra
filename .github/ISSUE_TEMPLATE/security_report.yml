@@ -1,0 +1,41 @@
+name: Security report
+description: Report a suspected security or privacy issue.
+title: '[Security]: '
+labels:
+    - '🔒 security'
+body:
+    - type: markdown
+      attributes:
+          value: |
+              Do not disclose sensitive details, credentials, personal information,
+              or real financial data in a public issue.
+
+              For security vulnerabilities, please use the private reporting channel
+              described in SECURITY.md instead of submitting a public issue.
+
+    - type: textarea
+      id: summary
+      attributes:
+          label: Summary
+          description: Briefly describe the suspected security or privacy issue.
+          placeholder: Describe the issue without exposing sensitive details...
+      validations:
+          required: true
+
+    - type: textarea
+      id: impact
+      attributes:
+          label: Potential impact
+          description: Describe the potential consequences of this issue.
+          placeholder: Explain the possible impact...
+      validations:
+          required: true
+
+    - type: textarea
+      id: reproduction
+      attributes:
+          label: Reproduction details
+          description: Provide only safe, non-sensitive information.
+          placeholder: Describe the general steps to reproduce the issue...
+      validations:
+          required: false

@@ -1,0 +1,42 @@
+name: Question
+description: Ask a question about Monetra.
+title: '[Question]: '
+labels:
+    - '❓ question'
+body:
+    - type: markdown
+      attributes:
+          value: |
+              Use this template to ask questions about Monetra.
+              Please check the existing documentation and issues before submitting.
+              Do not include secrets, personal information, or real financial data.
+
+    - type: textarea
+      id: question
+      attributes:
+          label: Question
+          description: What would you like to know?
+          placeholder: Clearly describe your question...
+      validations:
+          required: true
+
+    - type: textarea
+      id: context
+      attributes:
+          label: Context
+          description: Provide relevant background information.
+          placeholder: Explain what you are trying to understand or accomplish...
+      validations:
+          required: false
+
+    - type: textarea
+      id: attempted
+      attributes:
+          label: What have you tried?
+          description: Describe what you have already checked or attempted.
+          placeholder: |
+              - Documentation checked:
+              - Approaches tried:
+              - Related issues:
+      validations:
+          required: false
