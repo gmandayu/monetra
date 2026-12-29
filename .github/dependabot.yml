@@ -1,0 +1,48 @@
+version: 2
+
+updates:
+    # pnpm dependencies (monorepo)
+    - package-ecosystem: npm
+      directory: /
+      target-branch: development
+
+      schedule:
+          interval: weekly
+          day: monday
+          time: '09:00'
+          timezone: Asia/Jakarta
+
+      open-pull-requests-limit: 5
+
+      versioning-strategy: increase
+
+      groups:
+          dependencies:
+              update-types:
+                  - minor
+                  - patch
+
+      labels:
+          - dependencies
+
+      commit-message:
+          prefix: build
+
+    # GitHub Actions
+    - package-ecosystem: github-actions
+      directory: /
+      target-branch: development
+
+      schedule:
+          interval: monthly
+          time: '09:00'
+          timezone: Asia/Jakarta
+
+      open-pull-requests-limit: 3
+
+      labels:
+          - dependencies
+          - github-actions
+
+      commit-message:
+          prefix: ci
