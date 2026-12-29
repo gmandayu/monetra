@@ -1,0 +1,42 @@
+name: Mobile Build
+
+on:
+    workflow_dispatch:
+
+    push:
+        tags:
+            - 'mobile-v*.*.*'
+
+permissions:
+    contents: read
+
+jobs:
+    build:
+        name: Build Mobile
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: Checkout repository
+              uses: actions/checkout@v4
+
+            - name: Setup pnpm
+              uses: pnpm/action-setup@v4
+
+            - name: Setup Node.js
+              uses: actions/setup-node@v4
+              with:
+                  node-version: 24
+                  cache: pnpm
+
+            - name: Install dependencies
+              run: pnpm install --frozen-lockfile
+
+            - name: Setup EAS
+              uses: expo/expo-github-action@v8
+              with:
+                  eas-version: latest
+                  token: ${{ secrets.MONETRA_EXPO_TOKEN }}
+
+            - name: Build Android
+              working-directory: apps/mobile
+              run: eas build --platform android --profile production --non-interactive
