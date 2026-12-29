@@ -1,0 +1,51 @@
+{
+    "name": "monetra",
+    "private": "true",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "preinstall": "npx only-allow pnpm",
+        "dev": "turbo dev",
+        "dev:web": "turbo dev --filter=web",
+        "dev:mobile": "turbo dev --filter=mobile",
+        "build": "turbo build",
+        "lint": "turbo lint",
+        "lint:fix": "eslint . --fix",
+        "typecheck": "turbo typecheck",
+        "format": "prettier --write .",
+        "format:check": "prettier --check .",
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "prepare": "husky"
+    },
+    "lint-staged": {
+        "*.{js,jsx,ts,tsx}": [
+            "prettier --write"
+        ],
+        "*.{json,md,yml,yaml,css}": [
+            "prettier --write"
+        ]
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devEngines": {
+        "packageManager": {
+            "name": "pnpm",
+            "version": "12.31.0",
+            "onFail": "download"
+        }
+    },
+    "packageManager": "pnpm@12.31.0",
+    "type": "module",
+    "devDependencies": {
+        "@commitlint/cli": "^21.3.0",
+        "@commitlint/config-conventional": "^21.3.0",
+        "eslint": "^10.17.0",
+        "husky": "^9.1.7",
+        "lint-staged": "^17.7.1",
+        "prettier": "^3.10.3",
+        "turbo": "^2.11.17",
+        "typescript": "^7.1.2"
+    }
+}
