@@ -3,7 +3,6 @@
     "private": "true",
     "version": "1.0.0",
     "description": "",
-    "main": "index.js",
     "scripts": {
         "preinstall": "npx only-allow pnpm",
         "dev": "turbo dev",
