@@ -40,6 +40,11 @@ updates:
 
       open-pull-requests-limit: 3
 
+      groups:
+          github-actions:
+              patterns:
+                  - '*'
+
       labels:
           - dependencies
           - github-actions
