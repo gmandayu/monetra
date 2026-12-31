@@ -2,173 +2,42 @@
 
 ## Overview
 
-This document defines the user interface and experience principles for Monetra.
+This document serves as an entry point to Monetra's UI and design system documentation.
 
-The goal is to create a clear, consistent, accessible, and practical financial tracking experience across web and mobile applications.
+The design system establishes a consistent foundation for creating clear, practical, accessible, and reliable personal finance tracking experiences across web and mobile applications.
 
-## Design Principles
+Detailed design standards and implementation requirements are maintained in the following documents.
 
-### 1. Clarity
+## Design System Documentation
 
-Financial information should be easy to understand.
+### Design Principles
 
-- Use clear labels.
-- Present important values prominently.
-- Avoid unnecessary visual complexity.
-- Distinguish actual records from projections.
+[DESIGN_PRINCIPLES.md](../design-system/DESIGN_PRINCIPLES.md)
 
-### 2. Consistency
+Defines Monetra's design philosophy, core principles, user experience principles, financial information presentation, accessibility, and cross-platform consistency.
 
-Maintain consistent interaction patterns and visual language across the product.
+### Design Guidelines
 
-### 3. Practicality
+[DESIGN_GUIDELINES.md](../design-system/DESIGN_GUIDELINES.md)
 
-Routine financial recording should require minimal unnecessary interaction.
+Defines visual design standards, including design tokens, colors, typography, spacing, layout, visual hierarchy, and responsive behavior.
 
-### 4. Accuracy
+### Component Foundation
 
-Display financial values and transaction information clearly to reduce user errors.
+[COMPONENT_FOUNDATION.md](../design-system/COMPONENT_FOUNDATION.md)
 
-### 5. Accessibility
+Defines reusable component architecture, component variants, interaction behavior, interface states, accessibility, and component maintenance.
 
-Interfaces should remain usable across different devices and accessibility needs.
+## Branding Documentation
 
-## Visual Design
+Brand identity and visual asset requirements are maintained separately in:
 
-The design system should define:
+[Branding Overview](../branding/BRANDING_OVERVIEW.md)
 
-- Color palette.
-- Typography.
-- Spacing.
-- Layout.
-- Borders and radii.
-- Elevation and shadows.
-- Iconography.
-- Component states.
+The branding documentation covers the Monetra logo, iconography, colors, typography, illustrations, and product screenshots.
 
-Exact design tokens should be maintained in a centralized design system rather than duplicated across screens.
+## Maintenance
 
-## Typography
+The documents above serve as the primary references for Monetra's UI and design system.
 
-Typography should prioritize:
-
-- Readability.
-- Clear hierarchy.
-- Consistent font usage.
-- Legible financial values.
-- Appropriate text sizing.
-
-Financial amounts should remain easy to scan.
-
-## Color Usage
-
-Color should communicate meaning consistently.
-
-Potential semantic roles:
-
-- Primary — Main actions and brand emphasis.
-- Success — Positive confirmations and income indicators.
-- Danger — Destructive actions and expense-related warnings where appropriate.
-- Warning — Important notices.
-- Neutral — Supporting information and general interface elements.
-
-Color must not be the only way to communicate financial meaning.
-
-## Layout and Spacing
-
-- Maintain consistent spacing.
-- Group related information.
-- Prioritize important financial information.
-- Avoid overcrowded screens.
-- Support different screen sizes.
-- Keep common actions easy to reach.
-
-## Components
-
-Common components may include:
-
-- Buttons.
-- Inputs.
-- Selectors.
-- Dialogs.
-- Bottom sheets.
-- Cards.
-- Lists.
-- Transaction items.
-- Account summaries.
-- Financial amount displays.
-- Empty states.
-- Loading indicators.
-- Error messages.
-
-Reusable components should have consistent behavior and documented variants.
-
-## Transaction Entry
-
-Transaction forms should prioritize speed and accuracy.
-
-Requirements:
-
-- Clearly identify transaction type.
-- Validate required inputs.
-- Display monetary values clearly.
-- Prevent accidental duplicate submission.
-- Provide understandable validation feedback.
-- Communicate successful saves and failures.
-
-## Financial Information
-
-- Distinguish income, expenses, and transfers.
-- Display currency consistently.
-- Avoid ambiguous date and period labels.
-- Separate actual values from planned and projected values.
-- Avoid relying on color alone to communicate financial meaning.
-
-## Responsive Design
-
-### Web
-
-- Support desktop and smaller browser layouts.
-- Use available screen space effectively.
-- Maintain readable tables, lists, and summaries.
-
-### Mobile
-
-- Prioritize touch interaction.
-- Maintain comfortable touch targets.
-- Avoid unnecessary horizontal scrolling.
-- Respect platform interaction conventions.
-
-## Interface States
-
-Important screens should account for:
-
-- Loading.
-- Empty.
-- Success.
-- Error.
-- Offline.
-- Pending synchronization.
-- Disabled interactions.
-
-## Accessibility
-
-- Use semantic elements where supported.
-- Provide accessible labels.
-- Support keyboard interaction on web.
-- Maintain sufficient contrast.
-- Preserve readable text sizing.
-- Provide visible focus indicators.
-- Support assistive technologies.
-
-## Platform Consistency
-
-Web and mobile should share the same product principles and domain behavior.
-
-Visual implementation may differ when platform conventions require it.
-
-## Design System Maintenance
-
-Design tokens and reusable components should be updated centrally.
-
-UI changes should be reviewed for consistency, responsiveness, and accessibility.
+Changes to design principles, visual standards, components, or branding requirements should be reflected in their respective documentation to maintain consistency across the project.
